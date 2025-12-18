@@ -15,7 +15,7 @@
     "daisyui": "^5.0.50",
     "html2pdf.js": "^0.10.3",
     "langchain": "^0.3.30",
-    "next": "15.4.5",
+    "next": "15.4.10",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "react-hook-form": "^7.62.0",
